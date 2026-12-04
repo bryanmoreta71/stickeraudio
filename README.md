@@ -14,9 +14,9 @@ App Android (Kotlin + Jetpack Compose) para crear **stickers animados de WhatsAp
 
 Al tocar un sticker se reproduce su audio, y puedes enviar el audio o el sticker directamente a WhatsApp.
 
-## ⚠️ Limitación importante de WhatsApp
+## Stickers con sonido de WhatsApp (nov. 2026)
 
-El formato de stickers de WhatsApp (WebP animado) **no admite sonido**: ninguna app puede meter audio *dentro* de un sticker de WhatsApp. Por eso la app crea la pareja **sticker + clip de audio**; en el chat se envía el sticker y a continuación el audio (botón «Audio»).
+WhatsApp está activando poco a poco los **stickers con sonido**: se crean dentro de su propio editor de stickers (a partir de una foto o un video) y suenan al tocarlos. Según lo publicado hasta ahora, **no hay una API pública** para que apps externas añadan el audio: el paquete de stickers de terceros (`ContentProvider`) solo admite la imagen WebP. Por eso esta app guarda el **sticker animado + el clip de audio** por separado.
 
 Otros requisitos de WhatsApp que la app respeta: mínimo 3 y máximo 30 stickers por paquete, 512×512 px, ≤ 500 KB, ≤ 10 s, icono de bandeja 96×96 PNG.
 
